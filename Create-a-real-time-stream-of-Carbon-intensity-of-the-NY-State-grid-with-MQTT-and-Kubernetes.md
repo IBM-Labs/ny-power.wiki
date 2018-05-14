@@ -6,7 +6,7 @@ Create a real time stream of Carbon intensity of the NY State grid with MQTT and
 
 # Short Description
 
-
+TBD
 
 # Offering Type
 
@@ -14,7 +14,7 @@ Cloud
 
 # Introduction
 
-Two sentence introduction
+MQTT is a real time publish subscribe protocol that's really well suited for efficient distribution of data. Using a series of microservices we can convert existing open data about the NY state power grid into an open real time streaming service.
 
 # Author
 
