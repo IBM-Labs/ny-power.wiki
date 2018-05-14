@@ -6,7 +6,7 @@ Create a real time stream of Carbon intensity of the NY State grid with MQTT and
 
 # Short Description
 
-TBD
+Learn about MQTT for streaming realtime data.
 
 # Offering Type
 
@@ -34,12 +34,15 @@ By Sean Dague
 
 # Overview
 
-Two to three sentences about what the code pattern does and uses.
+The ny-power project uses a set of microservices to consume the open data about the performance of the NY State grid, and computes an approximate carbon intensity. This computed data is served in a real time MQTT stream, making it easy to consume in other applications. It also shows how to manage a set of data processing in Kubernetes with Helm.
 
 When the reader has completed this code pattern, they will understand how to:
 
-* goal 1
-* goal 2
+* Use MQTT in applications where streaming access to data is needed
+* Use Helm to deploy a Kubernetes application
+* Host a non cloud native service, like MQTT, in Kubernetes
+* Use Kubernetes microservices to process data in a loosely coupled way
+
 
 # Flow
 
