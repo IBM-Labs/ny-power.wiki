@@ -43,7 +43,7 @@ When the reader has completed this code pattern, they will understand how to:
 * Host a non cloud native service, like MQTT, in Kubernetes
 * Use Kubernetes microservices to process data in a loosely coupled way
 
-![Architecture Diagram](web/images/arch-diagram.png)
+![Architecture Diagram](https://github.com/IBM/ny-power/blob/master/web/images/arch-diagram.png)
 
 1. The user accesses the website
 2. The web browser directly accesses the MQTT service
